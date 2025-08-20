@@ -1,0 +1,10 @@
+services:
+  chat:
+    build: .
+    ports:
+      - "8787:8000"
+    environment:
+      - JWT_SECRET=change-me
+      - SQLITE_PATH=/data/chat.db
+    volumes:
+      - ./data:/data
